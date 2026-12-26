@@ -3,7 +3,7 @@
 
 package:
   name: r-missforest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 895a13c10c694f3de3347d56988d8c69abe527e55cff2f83ebf128369de0739f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
